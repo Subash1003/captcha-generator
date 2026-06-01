@@ -1,0 +1,104 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background-color:rgb(130, 107, 250);
+    font-family:'Courier New', Courier, monospace;
+    padding:15px;
+}
+
+.box{
+    width:100%;
+    max-width:350px;
+    border:2px solid #d3d3d3;
+    background-color:white;
+    border-radius:10px;
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+    padding:1.2rem;
+}
+
+.box h4{
+    text-align:center;
+}
+
+
+.abc{
+    position:relative;
+    width:100%;
+}
+
+.textbox{
+    width:100%;
+    border-radius:8px;
+    padding:0.7rem 2.8rem 0.7rem 1rem;
+    border:1px solid lightgrey;
+    outline:none;
+    font-size:16px;
+}
+
+
+.reloadicon{
+    position:absolute;
+    right:10px;
+    top:50%;
+    transform:translateY(-50%);
+    width:20px;
+    height:20px;
+    cursor:pointer;
+    border:1px solid lightgrey;
+    background-color:rgb(130, 107, 250);
+    border-radius:5px;
+    padding:3px;
+}
+
+.button{
+    border-radius:10px;
+    padding:0.8rem;
+    background-color:rgb(130, 107, 250);
+    color:white;
+    border:none;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.button:hover{
+    opacity:0.9;
+}
+
+#abc{
+    color:grey;
+    letter-spacing:4px;
+    font-weight:bold;
+    font-size:16px;
+}
+
+#result{
+    text-align:center;
+    margin-top:10px;
+}
+
+/* Mobile Devices */
+@media (max-width:480px){
+
+    .box{
+        max-width:100%;
+        padding:1rem;
+    }
+
+    .textbox{
+        font-size:15px;
+    }
+
+    .button{
+        font-size:15px;
+    }
+}

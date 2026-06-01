@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Captcha generator</title>
+    <link rel="stylesheet" href="./captcha.css">
+</head>
+<body>
+    <div class="box">
+        <h4>Captcha Generator</h4>
+        <div class="abc">
+            <input class="textbox" id="abc" type="text" readonly >
+            <img class="reloadicon" onclick="random()" src="./arrow-rotate-right-solid (1).png" alt="reloadicon">
+        </div>
+        <input class="textbox" id="xyz" type="text" placeholder="Enter captcha">
+        <button class="button" onclick="compare()" type="submit">Submit Captcha</button>
+    </div>
+    <p id="result"></p>
+    <script src="./captcha.js"></script>
+</body>
+</html>
